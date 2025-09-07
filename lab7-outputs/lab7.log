@@ -1,0 +1,21 @@
+[2025-09-07_15:04:49] common.sh initialized from hanan
+[2025-09-07_15:14:42] No process matching sleep\b
+[2025-09-07_15:14:43] No process matching sleep\b
+[2025-09-07_15:14:44] No process matching sleep\b
+[2025-09-07_15:15:25] PID=42716 CMD=sleep CPU=0.0% MEM=0MB
+[2025-09-07_15:15:26] PID=42716 CMD=sleep CPU=0.0% MEM=0MB
+[2025-09-07_15:15:27] PID=42716 CMD=sleep CPU=0.0% MEM=0MB
+[2025-09-07_15:25:21] Backup created: /home/hanan/lab7-outputs/lab7-20250907-152521.tgz
+[2025-09-07_15:25:21] Applied retention: kept last 3 archives
+[2025-09-07_15:28:02] Log parsing complete for /var/log/syslog (syslog)
+[2025-09-07_15:34:20] No files found matching pattern *.log
+[2025-09-07_15:35:04] No files found matching pattern *.log
+[2025-09-07_15:36:10] No files found matching pattern *.log
+[2025-09-07_15:36:52] No files found matching pattern *.log
+[2025-09-07_15:40:14] No files found matching pattern *.log
+[2025-09-07_15:44:26] Searching in DIR=/home/hanan/lab7/demo with PATTERN=*.log and OLDER_THAN=0
+[2025-09-07_15:44:26] No files found matching pattern *.log
+[2025-09-07_15:46:22] Searching in DIR=/home/hanan/lab7/demo with PATTERN=*.log and OLDER_THAN=0
+[2025-09-07_15:46:22] Found files: /home/hanan/lab7/demo/app-5.log /home/hanan/lab7/demo/app-2.log /home/hanan/lab7/demo/app-4.log /home/hanan/lab7/demo/app-1.log /home/hanan/lab7/demo/app-3.log
+[2025-09-07_15:46:22] Archived 5 files to /home/hanan/lab7-outputs/archive-20250907-154622.tgz
+[2025-09-07_15:46:22] Applied retention: kept last 3 archives

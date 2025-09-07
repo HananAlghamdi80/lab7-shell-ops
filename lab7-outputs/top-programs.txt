@@ -1,0 +1,10 @@
+   1433 kernel
+    361 systemd[1]
+     65 containerd[315]
+     65 containerd[312]
+     35 systemd-resolved[190]
+     20 subiquity_event.578[578]
+     20 subiquity_event.553[553]
+     17 systemd[803]
+     17 systemd[779]
+     17 dockerd[363]
